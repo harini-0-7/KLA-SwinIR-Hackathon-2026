@@ -1,0 +1,61 @@
+{
+    "model": {
+        "name": "SwinIR",
+        "upscale_factor": 2,
+        "input_size": "128x128",
+        "output_size": "256x256",
+        "checkpoint_epoch": 13
+    },
+    "validation": {
+        "samples": 320,
+        "split_ratio": "90/10",
+        "random_seed": 42
+    },
+    "swinir": {
+        "psnr_mean_db": 27.86732377125703,
+        "psnr_std_db": 4.544986613414436,
+        "psnr_min_db": 10.960307330430453,
+        "psnr_max_db": 42.88550642485079,
+        "ssim_mean": 0.7503226893874793,
+        "ssim_std": 0.17256063504634758,
+        "ssim_min": 0.20359519015851057,
+        "ssim_max": 0.9763291964846701,
+        "lpips_mean": 0.31550783063285054,
+        "lpips_std": 0.20401253703884412,
+        "lpips_min": 0.05456501245498657,
+        "lpips_max": 0.9716099500656128
+    },
+    "bicubic": {
+        "psnr_mean_db": 23.083107637377218,
+        "psnr_std_db": 3.5990448755927105,
+        "psnr_min_db": 10.198671670310409,
+        "psnr_max_db": 40.110652187528714,
+        "ssim_mean": 0.5468916673590429,
+        "ssim_std": 0.1977026279040666,
+        "ssim_min": 0.1241638813598291,
+        "ssim_max": 0.9557783100314439,
+        "lpips_mean": 0.4350897436030209,
+        "lpips_std": 0.15730662335371695,
+        "lpips_min": 0.1034398004412651,
+        "lpips_max": 0.920526385307312
+    },
+    "improvement": {
+        "psnr_gain_db": 4.784216133879813,
+        "ssim_gain": 0.20343102202843633,
+        "lpips_reduction": 0.11958191297017035,
+        "lpips_reduction_percent": 27.48442470279827
+    },
+    "win_rate": {
+        "psnr_percent": 100.0,
+        "ssim_percent": 93.75,
+        "lpips_percent": 78.75
+    },
+    "test_inference": {
+        "images": 400,
+        "successful": 400,
+        "failed": 0,
+        "runtime_seconds": 111.2197,
+        "average_seconds_per_image": 0.278049,
+        "throughput_images_per_second": 3.5965
+    }
+}
